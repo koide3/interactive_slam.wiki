@@ -1,5 +1,5 @@
 Example bag file: [hdl_400_dumped.tar.gz](https://drive.google.com/open?id=1ysDzO86ATBD7Yg6yQnyXVDm32Trx5EiX)  
-(You can create the dump file with [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam#example2-outdoor))
+(You can reproduce the example file with [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam#example2-outdoor))
 
 1. Start ***interactive_slam***
 ```bash
