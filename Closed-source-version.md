@@ -1,7 +1,7 @@
 ## Closed-source version features
 - Dense point cloud export
+- Fast odometry generation
 - Additional export file formats (PCD, LAS, TXT, etc.)
-- more
 
 ## Dense mapping results gallery (mapped with VLP16)
 
