@@ -1,3 +1,6 @@
+Example bag file: [hdl_400_dumped.tar.gz](https://drive.google.com/open?id=1ysDzO86ATBD7Yg6yQnyXVDm32Trx5EiX)  
+(You can create the dump file with [hdl_graph_slam](https://github.com/koide3/hdl_graph_slam#example2-outdoor))
+
 1. Start ***interactive_slam***
 ```bash
 rosrun interactive_slam interactive_slam
@@ -7,7 +10,7 @@ rosrun interactive_slam interactive_slam
 2. Open graph directory
 
 ```
-Menubar -> File -> Open -> New map -> Choose graph directory
+Menubar -> File -> Open -> New map -> Choose hdl_400_dumped directory
 ```
 
 ![Screenshot_20191016_171424 png](https://user-images.githubusercontent.com/31344317/66903021-a8ab1880-f03c-11e9-8121-f5d0619f7ef5.jpg)
