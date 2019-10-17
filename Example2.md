@@ -10,9 +10,9 @@ git clone https://github.com/RobustFieldAutonomyLab/LeGO-LOAM.git
 git clone https://github.com/koide3/odometry_saver.git
 ```
 
-### Generating odometry data
-
 *** Note: You need to edit "utility.h" in LeGO-LOAM to adapt it to your sensor. ***
+
+### Generating odometry data
 
 Launch odometry_saver:
 ```bash
