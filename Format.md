@@ -1,6 +1,6 @@
 ## Odometry directory structure
 
-Odometry directory contains a sequence of odometry frames (pairs of point cloud and odometry data). There should be a corresponding odometry data for each point cloud. Each filename represents the timestamp of a corresponding point cloud. (i.e., "%d_%d.pcd" % sec % nsec)
+Odometry directory contains a sequence of odometry frames (pairs of point cloud and odometry data). There should be a corresponding odometry data for each point cloud. Each filename represents the timestamp of the corresponding point cloud. (i.e., "%d_%d.pcd" % sec % nsec)
 
 ```
 odometry_directory
