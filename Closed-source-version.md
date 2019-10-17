@@ -2,6 +2,7 @@
 - Dense point cloud export
 - Fast odometry generation
 - Additional export file formats (PCD, LAS, TXT, etc.)
+- ROS independent cross platform (Ubuntu/Windows) (under development)
 - etc.
 
 ## Dense mapping results gallery (mapped with VLP16)
