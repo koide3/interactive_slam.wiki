@@ -2,6 +2,14 @@ In this example, we create a map with odometry data generated from a rosbag file
 
 Example rosbag file: [hdl_400.bag.tar.gz](http://www.aisl.cs.tut.ac.jp/databases/hdl_graph_slam/hdl_400.bag.tar.gz) (about 900MB)
 
+### Installation ###
+
+```bash
+cd catkin_ws/src
+git clone https://github.com/RobustFieldAutonomyLab/LeGO-LOAM.git
+git clone https://github.com/koide3/odometry_saver.git
+```
+
 ### Generating odometry data
 
 *** Note: You need to edit "utility.h" in LeGO-LOAM to adapt it to your sensor. ***
