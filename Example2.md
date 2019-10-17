@@ -49,7 +49,7 @@ File -> Open -> ROS -> Choose /tmp/odometry
 You can tweak parameters to change the keyframe interval and downsampling resolution:
 ![Screenshot_20191017_105657 png](https://user-images.githubusercontent.com/31344317/66971812-831a1f80-f0cd-11e9-9c33-b4956d3affeb.jpg)
 (downsample_resolution=0.1, keyframe_delta_x=2.0)  
-*** Note: Too many and dense keyframes affect the processing speed of the following map correction ***
+*** Note: Too many and dense keyframes affect the following map correction processing speed ***
 
 ### Save graph data
 
