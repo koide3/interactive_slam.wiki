@@ -67,5 +67,5 @@ You can tweak parameters to change the keyframe interval and downsampling resolu
 Menubar -> File -> Save -> Choose the destination directory
 ```
 
-You can open and correct the created graph with **interactive_slam**.
+You can open and edit the created graph with **interactive_slam**.
 See [Example1](https://github.com/koide3/interactive_slam/wiki/Example1).
