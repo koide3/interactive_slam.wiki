@@ -51,7 +51,7 @@ After finishing to play back the rosbag, press Ctrl+C to terminate odometry_save
 rosrun interactive_slam odometry2graph
 ```
 ```
-File -> Open -> ROS -> Choose /tmp/odometry
+Menubar -> File -> Open -> ROS -> Choose /tmp/odometry
 ```
 
 ![Screenshot_20191017_105630 png](https://user-images.githubusercontent.com/31344317/66971811-82818900-f0cd-11e9-8f70-852d4ca1b69f.jpg)
@@ -64,7 +64,7 @@ You can tweak parameters to change the keyframe interval and downsampling resolu
 ### Save graph data
 
 ```
-File -> Save -> Choose the destination directory
+Menubar -> File -> Save -> Choose the destination directory
 ```
 
 You can open and correct the created graph with **interactive_slam**.
