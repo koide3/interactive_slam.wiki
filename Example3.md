@@ -4,7 +4,7 @@ Example graph files:
   - [centrair_100_corrected.tar.gz](https://drive.google.com/open?id=1LmJyeloFGUKmLettE4uPt5wbCHP3mTSK) (18MB)
   - [centrair_101_graph.tar.gz](https://drive.google.com/open?id=1KfI_OayJgnyqE5ANGavdRZu3rPGRCqC-) (200MB)
 
-
+### Index
 1. [Loading Map Data](#loading)
 2. [Manual Loop Closing](#manual)
 3. [Automatic Loop Closing](#automatic)
