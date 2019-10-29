@@ -10,6 +10,7 @@ Example graph files:
 3. [Automatic Loop Closing](#automatic)
 4. [Edge Refinement](#refinement)
 5. [Plane Constraints](#plane)
+6. [Multiple Map Merging](#merge)
 
 ### Loading Map Data <a name="loading"></a>
 
@@ -91,5 +92,13 @@ Add a few more plane vertices to make the ground completely flat.
 ![Screenshot_20191029_103545 png](https://user-images.githubusercontent.com/31344317/67734320-17787080-fa44-11e9-9a53-3da2ab7f2210.jpg)
 ![Screenshot_20191029_103816 png](https://user-images.githubusercontent.com/31344317/67734321-18110700-fa44-11e9-9381-e9fd804745a6.jpg)
 ![Screenshot_20191029_103824 png](https://user-images.githubusercontent.com/31344317/67734322-18110700-fa44-11e9-9e56-0a1eaccd3859.jpg)
+
+### Multiple Map Merging <a name="merge"></a>
+
+![Screenshot_20191029_103937 png](https://user-images.githubusercontent.com/31344317/67734383-47c00f00-fa44-11e9-88b0-30065b9497bb.jpg)
+![Screenshot_20191029_103959 png](https://user-images.githubusercontent.com/31344317/67734385-4858a580-fa44-11e9-86e3-04ab22cb1f96.jpg)
+![Screenshot_20191029_104028 png](https://user-images.githubusercontent.com/31344317/67734386-4858a580-fa44-11e9-9aef-a214b1e2b1ce.jpg)
+![Screenshot_20191029_104125 png](https://user-images.githubusercontent.com/31344317/67734387-4858a580-fa44-11e9-8b07-7e3eca6aad52.jpg)
+![Screenshot_20191029_104211 png](https://user-images.githubusercontent.com/31344317/67734388-4858a580-fa44-11e9-8080-2e3d0a7b758e.jpg)
 
 (under constraction)
