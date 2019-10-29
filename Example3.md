@@ -87,4 +87,9 @@ Add a few more plane vertices to make the ground completely flat.
 
 ![Screenshot_20191029_103426 png](https://user-images.githubusercontent.com/31344317/67733988-37f3fb00-fa43-11e9-9b10-775bfd1eec9c.jpg)
 
+![Screenshot_20191029_103530 png](https://user-images.githubusercontent.com/31344317/67734318-17787080-fa44-11e9-9784-48bf59b77ede.jpg)
+![Screenshot_20191029_103545 png](https://user-images.githubusercontent.com/31344317/67734320-17787080-fa44-11e9-9a53-3da2ab7f2210.jpg)
+![Screenshot_20191029_103816 png](https://user-images.githubusercontent.com/31344317/67734321-18110700-fa44-11e9-9381-e9fd804745a6.jpg)
+![Screenshot_20191029_103824 png](https://user-images.githubusercontent.com/31344317/67734322-18110700-fa44-11e9-9e56-0a1eaccd3859.jpg)
+
 (under constraction)
