@@ -77,5 +77,8 @@ To make the plane the reference ground plane (nx=0, ny=0, nz=1, d=0), ```Right c
 
 ![Screenshot_20191029_103248](https://user-images.githubusercontent.com/31344317/67733182-ecd8e880-fa40-11e9-9e1d-f063c2c26ecf.png)
 
+Add a few more plane vertices to make the ground completely flat.
+
+![Screenshot_20191029_103426 png](https://user-images.githubusercontent.com/31344317/67733988-37f3fb00-fa43-11e9-9b10-775bfd1eec9c.jpg)
 
 (under constraction)
