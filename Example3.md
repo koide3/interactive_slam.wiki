@@ -73,7 +73,7 @@ This process chooses an edge with a large error and performs scan matching betwe
 
 ## Plane Constraints <a name="plane"></a>
 
-We still see global distortion on the map. First, create several plane constraints to make the floor plane flat: ``` Right click a point on the ground -> Plane detection ``` To extract plane candidate points, tweak the region growing parameters and click ```Perform```. Orange points are points to be used for the following plane detection process. Check if they are all lying on the plane. If not, tweak "Smoothness threshold" and re-press ```Perform```. Then, to perform RANSAC-based plane detection, click ```Detect```. The rainbow points represent the points detected as the inliers of the plane. If they are all on the plane to be detected, press ```Add edge``` to add a plane vertex to the pose graph.
+We still see global distortion on the map. Let us create several plane constraints to make the floor plane flat: ``` Right click a point on the ground -> Plane detection ``` To extract plane candidate points, tweak the region growing parameters and click ```Perform```. Orange points are points to be used for the following plane detection process. Check if they are all lying on the plane. If not, tweak "Smoothness threshold" and re-press ```Perform```. Then, to perform RANSAC-based plane detection, click ```Detect```. The rainbow points represent the points detected as the inliers of the plane. If they are all on the plane to be detected, press ```Add edge``` to add a plane vertex to the pose graph.
 
 ![Screenshot_20191029_112904](https://user-images.githubusercontent.com/31344317/67732644-67086d80-fa3f-11e9-9a38-6a96a8c622bd.png)
 
