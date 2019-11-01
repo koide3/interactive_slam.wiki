@@ -4,7 +4,7 @@ Example graph files:
   - [centrair_100_corrected.tar.gz](https://drive.google.com/open?id=1LmJyeloFGUKmLettE4uPt5wbCHP3mTSK) (18MB)
   - [centrair_101_graph.tar.gz](https://drive.google.com/open?id=1KfI_OayJgnyqE5ANGavdRZu3rPGRCqC-) (200MB)
 
-### Index
+## Index
 1. [Loading Map Data](#loading)
 2. [Manual Loop Closing](#manual)
 3. [Automatic Loop Closing](#automatic)
@@ -12,7 +12,7 @@ Example graph files:
 5. [Plane Constraints](#plane)
 6. [Multiple Map Merging](#merge)
 
-### Loading Map Data <a name="loading"></a>
+## Loading Map Data <a name="loading"></a>
 
 Open "centrair_101_graph":
 
@@ -23,7 +23,7 @@ Menubar -> File -> Open -> New map -> Choose "centrair_101_graph"
 You see a largely distorted map generated from odometry data given by LeGO-LOAM (Disable z_clipping in the Shader setting window to see the entire map). Let's correct this using several map correction features.
 ![Screenshot_20191029_101343 png](https://user-images.githubusercontent.com/31344317/67730818-8c927880-fa39-11e9-98af-215418654941.jpg)
 
-### Manual Loop Closing <a name="manual"></a>
+## Manual Loop Closing <a name="manual"></a>
 
 Choose two keyframes to make a loop constraint.
 
@@ -46,7 +46,7 @@ Once the edge is added to the pose graph, graph optimization is performed and yo
 
 ![Screenshot_20191029_102105 png](https://user-images.githubusercontent.com/31344317/67731715-71753800-fa3c-11e9-8a3b-e2f5ce1e72cd.jpg)
 
-### Automatic Loop Closing <a name="automatic"></a>
+## Automatic Loop Closing <a name="automatic"></a>
 
 To improve the local consistency of the map (resolving doubled walls), perform automatic loop closing.
 ```
@@ -58,7 +58,7 @@ During this process, keyframes are compared with their neighbor keyframes, and i
 
 ![Screenshot_20191029_102231 png](https://user-images.githubusercontent.com/31344317/67731932-1d1e8800-fa3d-11e9-9373-d615182cd2b8.jpg)
 
-### Pose Edge Refinement <a name="refinement"></a>
+## Pose Edge Refinement <a name="refinement"></a>
 
 There are still large distortion caused by some errors in odometry data. Improve the map quality by refining the relative pose constraints.
 
@@ -71,7 +71,7 @@ This process choose an edge with a large error and re-performs scan matching bet
 
 ![Screenshot_20191029_103148 png](https://user-images.githubusercontent.com/31344317/67732525-fe20f580-fa3e-11e9-8cf4-741a0641e704.jpg)
 
-### Plane Constraints <a name="plane"></a>
+## Plane Constraints <a name="plane"></a>
 
 We still see global distortion on the map. First, create several plane constraints to make the floor plane flat: ``` Right click a point on the ground -> Plane detection ``` To extract plane candidate points, tweak the region growing parameters and click ```Perform```. Orange points are points to be used for the following plane detection process. Check if they are all lying on the plane. If not, tweak "Smoothness threshold" and re-press ```Perform```. Then, to perform RANSAC-based plane detection, click ```Detect```. The rainbow points represent the points detected as the inliers of the plane. If they are all on the plane to be detected, press ```Add edge``` to add a plane vertex to the pose graph.
 
@@ -100,7 +100,7 @@ Now, the corridor looks straight. You can add more wall planes to further improv
 ![Screenshot_20191029_103816 png](https://user-images.githubusercontent.com/31344317/67734321-18110700-fa44-11e9-9381-e9fd804745a6.jpg)
 ![Screenshot_20191029_103824 png](https://user-images.githubusercontent.com/31344317/67734322-18110700-fa44-11e9-9e56-0a1eaccd3859.jpg)
 
-### Multiple Map Merging <a name="merge"></a>
+## Multiple Map Merging <a name="merge"></a>
 
 ![Screenshot_20191029_103937 png](https://user-images.githubusercontent.com/31344317/67734383-47c00f00-fa44-11e9-88b0-30065b9497bb.jpg)
 ![Screenshot_20191029_103959 png](https://user-images.githubusercontent.com/31344317/67734385-4858a580-fa44-11e9-86e3-04ab22cb1f96.jpg)
