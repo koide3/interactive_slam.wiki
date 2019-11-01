@@ -67,7 +67,7 @@ Menubar -> Graph -> Edge refinement -> Start
 ```
 ![Screenshot_20191029_103139](https://user-images.githubusercontent.com/31344317/67732247-0d537380-fa3e-11e9-914b-6c597176b4b7.png)
 
-This process choose an edge with a large error and re-performs scan matching between the keyframes connected with the edge. We use the relative pose estimated by pose graph optimization as the initial guess. Since the estimated relative pose is expected to be close to the true pose, the scan matching with the good initial guess likely to converge to a good result. If the fitness score between the keyframes is improved after the re-scan matching process, the relative pose constraint is updated with the new pose.
+This process chooses an edge with a large error and performs scan matching between the keyframes connected with the edge. We use the relative pose estimated by pose graph optimization as the initial guess. Since the estimated relative pose is expected to be close to the true pose, the scan matching with the good initial guess likely to converge to a good result. If the fitness score between the keyframes is improved after the re-scan matching process, the relative pose constraint is updated with the new pose.
 
 ![Screenshot_20191029_103148 png](https://user-images.githubusercontent.com/31344317/67732525-fe20f580-fa3e-11e9-8cf4-741a0641e704.jpg)
 
