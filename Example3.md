@@ -112,6 +112,12 @@ Add an edge between frames in each of the maps (All the vertices must be in a si
 
 ![Screenshot_20191029_103959 png](https://user-images.githubusercontent.com/31344317/67734385-4858a580-fa44-11e9-86e3-04ab22cb1f96.jpg)
 ![Screenshot_20191029_104028 png](https://user-images.githubusercontent.com/31344317/67734386-4858a580-fa44-11e9-9aef-a214b1e2b1ce.jpg)
+
+```
+Menubar -> Graph editor -> Unfix Vertex 343
+Menubar -> Graph -> Optimize
+```
+
 ![Screenshot_20191029_104125 png](https://user-images.githubusercontent.com/31344317/67734387-4858a580-fa44-11e9-8b07-7e3eca6aad52.jpg)
 ![Screenshot_20191029_104211 png](https://user-images.githubusercontent.com/31344317/67734388-4858a580-fa44-11e9-8080-2e3d0a7b758e.jpg)
 
