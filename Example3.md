@@ -88,8 +88,15 @@ Add a few more plane vertices to make the ground completely flat.
 
 ![Screenshot_20191029_103426 png](https://user-images.githubusercontent.com/31344317/67733988-37f3fb00-fa43-11e9-9b10-775bfd1eec9c.jpg)
 
+To make the corridor straight, add two new wall planes at the both sides of the corridor. Then, ```Right click a plane -> Loop begin -> Right click another one -> Loop end". Configure parameters as follows and press "Add Edge":
+
+- Plane mode: PRALLEL
+- Information scale: 1000.0
+
 ![Screenshot_20191029_103530 png](https://user-images.githubusercontent.com/31344317/67734318-17787080-fa44-11e9-9784-48bf59b77ede.jpg)
-![Screenshot_20191029_103545 png](https://user-images.githubusercontent.com/31344317/67734320-17787080-fa44-11e9-9a53-3da2ab7f2210.jpg)
+
+Now, the corridor looks straight. You can add more wall planes to further improve the map quality.
+
 ![Screenshot_20191029_103816 png](https://user-images.githubusercontent.com/31344317/67734321-18110700-fa44-11e9-9381-e9fd804745a6.jpg)
 ![Screenshot_20191029_103824 png](https://user-images.githubusercontent.com/31344317/67734322-18110700-fa44-11e9-9e56-0a1eaccd3859.jpg)
 
