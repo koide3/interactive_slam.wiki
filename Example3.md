@@ -113,9 +113,17 @@ Add an edge between frames in each of the maps (All the vertices must be in a si
 ![Screenshot_20191029_103959 png](https://user-images.githubusercontent.com/31344317/67734385-4858a580-fa44-11e9-86e3-04ab22cb1f96.jpg)
 ![Screenshot_20191029_104028 png](https://user-images.githubusercontent.com/31344317/67734386-4858a580-fa44-11e9-9aef-a214b1e2b1ce.jpg)
 
+The very first vertex of the second map has been fixed, and it prevents the map to be fused into the other map. Unfix that vertex and perform graph optimization.
+
 ```
 Menubar -> Graph editor -> Unfix Vertex 343
 Menubar -> Graph -> Optimize
+```
+
+Perform automatic loop closing to fuse the two maps into one.
+
+```
+Menubar -> Graph -> Automatic loop detection -> OK
 ```
 
 ![Screenshot_20191029_104125 png](https://user-images.githubusercontent.com/31344317/67734387-4858a580-fa44-11e9-8b07-7e3eca6aad52.jpg)
