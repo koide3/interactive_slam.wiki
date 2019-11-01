@@ -102,7 +102,14 @@ Now, the corridor looks straight. You can add more wall planes to further improv
 
 ## Multiple Map Merging <a name="merge"></a>
 
+```
+Menubar -> File -> Open -> Merge map
+```
+
 ![Screenshot_20191029_103937 png](https://user-images.githubusercontent.com/31344317/67734383-47c00f00-fa44-11e9-88b0-30065b9497bb.jpg)
+
+Add an edge between frames in each of the maps (All the vertices must be in a single graph for optimization). 
+
 ![Screenshot_20191029_103959 png](https://user-images.githubusercontent.com/31344317/67734385-4858a580-fa44-11e9-86e3-04ab22cb1f96.jpg)
 ![Screenshot_20191029_104028 png](https://user-images.githubusercontent.com/31344317/67734386-4858a580-fa44-11e9-9aef-a214b1e2b1ce.jpg)
 ![Screenshot_20191029_104125 png](https://user-images.githubusercontent.com/31344317/67734387-4858a580-fa44-11e9-8b07-7e3eca6aad52.jpg)
