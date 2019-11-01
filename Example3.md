@@ -120,13 +120,12 @@ Menubar -> Graph editor -> Unfix Vertex 343
 Menubar -> Graph -> Optimize
 ```
 
+![Screenshot_20191029_104125 png](https://user-images.githubusercontent.com/31344317/67734387-4858a580-fa44-11e9-8b07-7e3eca6aad52.jpg)
+
 Perform automatic loop closing to fuse the two maps into one.
 
 ```
 Menubar -> Graph -> Automatic loop detection -> OK
 ```
 
-![Screenshot_20191029_104125 png](https://user-images.githubusercontent.com/31344317/67734387-4858a580-fa44-11e9-8b07-7e3eca6aad52.jpg)
 ![Screenshot_20191029_104211 png](https://user-images.githubusercontent.com/31344317/67734388-4858a580-fa44-11e9-8080-2e3d0a7b758e.jpg)
-
-(under constraction)
