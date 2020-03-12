@@ -1,5 +1,7 @@
 ***Edit:*** You can use [the customized LeGO-LOAM](https://github.com/koide3/LeGO-LOAM-BOR) to save the mapping result in the dump format readable from *interactive_slam*. The mapping result will be written to ```/tmp/dump``` after running ```run.launch```.
 
+---
+
 In this example, we create a map with odometry data generated from a rosbag file using LeGO-LOAM.  
 Example rosbag file: [hdl_400.bag.tar.gz](http://www.aisl.cs.tut.ac.jp/databases/hdl_graph_slam/hdl_400.bag.tar.gz) (about 900MB)
 
