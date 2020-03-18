@@ -1,4 +1,4 @@
-In this example, we correct a distorted map with loop closing, edge refinement, and plane constraints, then merge it with another map.
+In this example, we correct a largely bent map with loop closing, edge refinement, and plane constraints, then merge it with another map.
 
 Example graph files: 
   - [centrair_100_corrected.tar.gz](https://drive.google.com/open?id=1LmJyeloFGUKmLettE4uPt5wbCHP3mTSK) (18MB)
