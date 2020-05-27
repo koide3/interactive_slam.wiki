@@ -1,7 +1,7 @@
 ## Closed-source version features
 - Dense point cloud export
 - Fast odometry generation
-- Additional export file formats (PCD, LAS, TXT, etc.)
+- Additional export file formats (PCD, PLY, TXT, etc.)
 - ROS independent cross platform (Ubuntu/Windows)
 - etc.
 
