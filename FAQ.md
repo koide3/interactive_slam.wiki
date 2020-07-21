@@ -2,7 +2,7 @@
 
 ### Solution1
 
-src/imgui_application.cpp :
+Edit src/imgui_application.cpp :
 ```cpp
 // glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 3);
 // glfwWindowHint(GLFW_CONTEXT_VERSION_MINOR, 0);
