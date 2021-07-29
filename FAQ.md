@@ -23,3 +23,11 @@ source devel/setup.bash
 rosrun interactive_slam interactive_slam
 ```
 https://github.com/SMRT-AIST/interactive_slam/issues/31
+
+# UI doesn't work in Docker
+
+https://github.com/SMRT-AIST/interactive_slam/issues/28
+
+```bash
+sudo apt-get install zenity
+```
